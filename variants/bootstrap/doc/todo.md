@@ -5,17 +5,17 @@
 - [x] Repo scaffolding, build, workflow, smoke test.
 - [x] `node tools/build-pages.mjs` verified locally: all variants build into
       `_site/<name>/`, subpath asset paths work, no console errors.
-- [ ] Push to `main`; check the Actions run is green.
-- [ ] Repo Settings → Pages → Source: **GitHub Actions**.
-- [ ] Open `https://hughg.github.io/dragon-survivor/bootstrap/` on the laptop.
-- [ ] Read `/bootstrap/#diag` for local sanity.
-- [ ] **On her tablet**: open the URL. Note what actually happens.
-      - [ ] Which browser/launcher, and how many taps to get in.
-      - [ ] `#diag` values: viewport, display-mode, localStorage, touch points.
-      - [ ] Try manifest install / add to home screen. Record if it's blocked.
-      - [ ] Rough fps: does walking feel smooth?
-- [ ] Write findings into design.md ("Tablet notes"). This is the real deliverable.
-- [ ] Decide: bookmark / installed PWA / TWA / dad-holds-it.
+- [x] Push to `main`; check the Actions run is green.
+- [x] Repo Settings → Pages → Source: **GitHub Actions**.
+- [x] Open `https://hughg.github.io/dragon-survivor/bootstrap/` on the laptop — plays.
+- [x] **On her tablet**: plays. `#diag` readings recorded in design.md:
+      1334×800 @1.5, fullscreen works from the button, localStorage works,
+      5 touch points, 60 fps.
+- [ ] Try manifest install / add to home screen (still untested; lower priority
+      now that fullscreen is one tap away).
+- [ ] Auto-fullscreen on her first tap (user gesture) so she never has to ask.
+- [x] Findings written into design.md ("Tablet notes").
+- [x] Decide: browser + bookmark. Escalation to PWA/TWA not needed.
 
 ## Session 1 — with her (~40 min)
 

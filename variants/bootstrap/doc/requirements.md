@@ -10,7 +10,7 @@ Target: one sitting. The game can be mostly placeholder.
 
 - **R0.1** ✓ Static SPA builds with `npm run build` and needs no server.
 - **R0.2** ✓ Push to `main` publishes to GitHub Pages; the bootstrap lives at
-  `/<repo>/bootstrap/`.
+  `/<repo>/bootstrap/`. Verified 2026-12-27.
 - **R0.3** ✓ Works offline-first style: relative asset paths, no CDN fetches.
 - **R0.4** ✓ Installable-style manifest (`display: fullscreen`, landscape) so it
   can be added to a home screen if the launcher allows it.
@@ -20,8 +20,8 @@ Target: one sitting. The game can be mostly placeholder.
   touch points, localStorage, UA — readable on her tablet without a dev console.
 - **R0.7** ✓ Smoke test runs headless at 1024×600 with touch emulation: page
   loads, no console errors, one egg can be collected.
-- **R0.8** ☐ **Verified on the actual tablet**: URL loads, touch works, she can
-  start playing within three taps.
+- **R0.8** ✓ **Verified on the actual tablet** (2026-12-27): loads, plays, 60 fps,
+  localStorage works, fullscreen available from the diag button.
 
 Done = she has played it on the tablet at least once.
 

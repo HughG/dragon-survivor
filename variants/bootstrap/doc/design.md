@@ -9,7 +9,7 @@
 | 2026-12-27 | GitHub Actions build → `deploy-pages`, one folder per variant | "Deploy from branch" can't build TS, and would force committing `dist/` |
 | 2026-12-27 | Canvas 2D for the field, DOM for the sidebar | Canvas text is a pain and the sidebar is where the maths lives; DOM gives crisp text, free layout, and accessibility |
 | 2026-12-27 | Tap/drag-to-walk instead of a d-pad | One input rule, no layout cost, no "my thumb is on the screen" occlusion; d-pad is a variant to test later |
-| 2026-12-27 | Layout stays playable *without* fullscreen | Chrome on Android needs an installed PWA for chrome-less display and a kid launcher may forbid installing one. Don't ship a design that depends on it |
+| 2026-12-27 | Layout stays playable *without* fullscreen | Chrome on Android often needs an installed PWA for chrome-less display and a kid launcher may forbid installing one. Don't ship a design that depends on it. **Superseded in practice**: her browser allows `requestFullscreen()`, we just haven't automated it |
 | 2026-12-27 | No service worker | Installability doesn't need one; a stale-SW cache is the classic "my fix didn't deploy" trap on the one device we can't debug |
 | 2026-12-27 | `localStorage`, debounced, plus JSON export | IndexedDB is more code for no gain at this size; if the launcher wipes storage, export/import is the fallback |
 
@@ -33,7 +33,27 @@ Bump `v` and write a migration when the shape changes.
 
 ## Tablet notes
 
-- Reference target: 1024×600 landscape, Chrome ~90, 1–2 GB RAM, touch only.
+### Measured on her tablet, 2026-12-27 (`#diag`)
+
+| Reading | Value |
+|---|---|
+| screen | 1334×800 CSS @1.5 dpr (≈2001×1200 physical) |
+| display-mode | `browser`; `fullscreen` after tapping the Fullscreen button |
+| colour depth | 24-bit |
+| touch | 5 points, coarse true |
+| localStorage | works |
+| fps | 60 |
+
+Conclusions:
+
+- The 1024×600 / 1–2 GB target was pessimistic; the device is comfortable.
+- `requestFullscreen()` **is** permitted from her browser, so an installed PWA is
+  not required for chrome-less play. It currently costs one tap per session; the
+  fix is to request it on her first tap of the game (a user gesture). Not built.
+- PWA install / add-to-home-screen is still untested. Lower priority now.
+
+### Rules that still hold
+
 - `100dvh` not `100vh`; `overscroll-behavior: none`; `touch-action` off on the
   canvas; `user-select: none`; `-webkit-tap-highlight-color: transparent`.
 - Keyboard is never required. Every action is a tap.

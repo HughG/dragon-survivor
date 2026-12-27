@@ -112,8 +112,8 @@ Change these only with a written reason in `design.md`.
 | App shape | Static SPA, no server, no login, no build-time secrets | GitHub Pages can host it; nothing to keep running |
 | Stack | Vite + TypeScript, vanilla DOM or Canvas 2D. No game engine, no WebGL | 2019-ish low-end Android; bundle <500 KB; 60 fps on a 2D canvas is easy, WebGL is not |
 | Deploy | `main` → GitHub Pages, one folder per variant (`/<name>/`) | Merge = live; tablet refresh = playing |
-| Tablet assumptions | ~1024×600, Chrome ~90, 1–2 GB RAM, touch only, no keyboard | Design and test at that size and with touch emulation |
-| Fullscreen | PWA: `manifest.webmanifest` with `display: "fullscreen"`, icons, then "Add to Home Screen" | Chrome won't go fullscreen on a page load, but an installed PWA does. Don't fight the browser |
+| Tablet assumptions | **Measured 2026-12-27:** 1334×800 @1.5 dpr, 5-point touch, 60 fps, `localStorage` works, `requestFullscreen()` allowed | Better than the 1024×600 / 1–2 GB guess. Design for ~1024×600 anyway; the margin is free |
+| Fullscreen | PWA manifest (`display: "fullscreen"`) **or** a `requestFullscreen()` on a user gesture | Chrome won't go fullscreen on page load, but it does accept a call from a tap. Don't fight the browser |
 | Sizing | `100dvh`, `overscroll-behavior: none`, `touch-action: none`, `user-select: none`, 44px min tap targets | Kills pull-to-refresh, zoom, URL-bar jump, accidental text selection |
 | Testing | Playwright smoke test: loads, no console errors, one screenshot at tablet size | The tablet must never be the first place we find a break |
 
