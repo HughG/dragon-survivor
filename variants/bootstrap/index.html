@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#10171a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Dragons</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="field" aria-label="forest"></canvas>
+      <aside>
+        <header><b>Forest</b><span id="saved" class="saved"></span></header>
+        <div id="rows"></div>
+        <div class="panel">
+          <div id="stack" class="stack"></div>
+          <div class="frac"><span id="fracText">0 of 12</span><span id="parity" class="badge"></span></div>
+        </div>
+        <div class="panel">
+          <div class="label">distance</div>
+          <div id="dist" class="big">0.0 m</div>
+        </div>
+        <div class="panel">
+          <div class="label">where you've been</div>
+          <canvas id="spark"></canvas>
+        </div>
+        <div class="coords">
+          <span>x <b id="px">0</b></span>
+          <span>y <b id="py">0</b></span>
+        </div>
+        <button id="diagBtn" class="gear" aria-label="details">⚙</button>
+      </aside>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

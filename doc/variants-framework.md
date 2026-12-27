@@ -46,17 +46,18 @@ Score 1–5 (5 = best) before committing. Rule of thumb: **≥20/25 builds now;
 
 | Variant idea | Time-to-fun | Tablet safety | She'll want it again | Curtain value | Reuses prior code | Total |
 |---|---|---|---|---|---|---|
-| Forest walkabout slice (wood+fire, stats sidebar) | 4 | 3 | 4 | 4 | – (baseline) | 20 |
+| **bootstrap** (built) — walkabout, finds eggs, passive maths panel | 5 | 2 | 3 | 4 | – | 14 — bought for de-risking |
+| Forest walkabout slice (wood+fire, stats sidebar) | 4 | 3 | 4 | 4 | 5 | 20 |
 | Breeding lab (drag two dragons, see inherited stats) | 5 | 5 | 5 | 5 | 4 | **24** |
 | Element battle (matchups; edit the damage formula) | 4 | 5 | 4 | 5 | 5 | **23** |
 | Habitat builder / idle (dragons produce items) | 4 | 4 | 4 | 4 | 4 | 20 |
 | Crystal/portal grid roguelike | 2 | 4 | 4 | 3 | 3 | 16 |
 | "The full game, 15 elements" | 1 | 2 | 5 | 3 | – | kill — that's the destination, not a variant |
 
-Suggested order: **walkabout slice** (proves the pipeline, input and engine, and
-gives her something to walk around in) → **breeding lab** (her favourite
-mechanic, cheapest to build, best curtain) → **battle** (element maths, editable
-formula — the first real "edit the code" moment).
+Suggested order: **bootstrap** (pipeline, touch, fullscreen, saving — the
+unknowns that aren't about the game) → **breeding lab** (her favourite mechanic,
+cheapest to build, best curtain) → **battle** (element maths, editable formula)
+→ grow the walkabout slice only once the lo-fi version has been played twice.
 
 Rejected ideas aren't deleted; they sit in the table with a total.
 
